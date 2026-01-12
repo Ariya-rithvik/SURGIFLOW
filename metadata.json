@@ -1,0 +1,8 @@
+{
+  "name": "SurgiFlow AI v4 - Aegis Assistant",
+  "description": "Advanced multi-modal surgical assistant with vision-based crisis detection and Tableau-style analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
